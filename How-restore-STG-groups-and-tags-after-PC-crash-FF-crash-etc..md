@@ -1,0 +1,1 @@
+![session-restore-with-stg](https://user-images.githubusercontent.com/7843031/45314741-3adc1580-b53b-11e8-936f-aa8b44581f2f.gif)
