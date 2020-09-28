@@ -27,3 +27,5 @@ done
 ```
 Throw that in to LibreOffice Calc, and you'll have something looking like this:
 ![Tabs count over time, looking like stocks.](https://c7.ee/l/gh/tab-stonks.png)
+
+For more detailed stonks, having an ID for each backup, and getting data per-group could visualize what groups are moving, what are stuck.
